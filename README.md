@@ -62,6 +62,7 @@ A curated list of iPhone and iPad apps for early learning, reading, math, Chines
 
 - [Road Trip Bingo by Bright Bird](https://apps.apple.com/app/id1069509449) - Classic travel bingo to keep kids looking out the window on trips.
 - [Lumi Trip Planet](https://apps.apple.com/app/id6787193643) ([Google Play](https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet)) - Lumi Studio kids travel app — offline, age-appropriate activities that keep children busy on planes and road trips, with no third-party ads or tracking and purchases behind a parental gate. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/tripplanet.html)
+- [Bubble Ocean Friends](https://apps.apple.com/app/id6835361966) ([Google Play](https://play.google.com/store/apps/details?id=com.yong076.oceanfriends)) - Offline, pay-once ocean exploration app for ages 6-8 featuring 37 sea creatures whose names are read aloud in English, Japanese, and Korean across 64 stages, with no ads or data collection.
 
 ## Further reading
 
